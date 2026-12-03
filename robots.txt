@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://alam-alden.github.io/books-forum/sitemap.xml
